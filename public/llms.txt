@@ -1,0 +1,51 @@
+# BTrained
+
+> BTrained is an AI-powered Learning and Enablement Platform by Baigen Technolabs designed to help organisations create, manage and deliver branded online learning experiences.
+
+## Overview
+- Tagline: Your Brand. Your Academy. Your Learning Ecosystem.
+- Headline: Your Knowledge. Your Platform. Your Brand.
+- Website: https://btrained.baigenlabs.com/
+
+## Core Capabilities
+- Course Management: Create, organise and manage courses easily.
+- AI Content Creation: Get AI assistance to develop learning materials.
+- Assessments: Create tests and evaluate learner knowledge.
+- Certifications: Provide certificates to learners after completion.
+- Learner Management: Manage students, employees and training participants.
+- Analytics & Reports: Track learner progress and training performance.
+
+## White-Label & Custom Branding
+- Customise with your company logo, brand colours, custom domain, branded learner portal, own courses and certificates, and branded communication.
+- Available white-label features depend on the selected package and implementation.
+
+## AI-Powered Learning
+- AI-Assisted Course Development: Simplify the process of preparing course content.
+- Intelligent Learning Assistance: Help learners understand topics and concepts.
+- Personalised Learning: Support learning journeys based on different needs.
+- Content Transformation: Turn existing knowledge and documents into structured learning resources.
+
+## Who Can Use BTrained?
+- Corporate Companies: Train employees and manage onboarding.
+- Schools & Colleges: Deliver online education and training.
+- Training Institutes: Launch your own online training academy.
+- Consultants & Coaches: Turn your expertise into online courses.
+- Franchise Businesses: Manage training across multiple locations.
+- Technology Companies: Educate customers and business partners.
+
+## How BTrained Works
+1. Create Your Platform: Set up your learning environment.
+2. Customise Your Brand: Add your logo, colours and domain.
+3. Upload Your Courses: Organise your training materials and programmes.
+4. Invite Your Learners: Give students or employees access to courses.
+5. Track & Improve: Monitor performance and learning progress.
+
+## Frequently Asked Questions
+- What is BTrained? BTrained is an AI-powered, white-label learning platform that helps organisations create and manage their own online academies.
+- Who can use BTrained? Companies, colleges, training institutes, consultants, coaches and educational organisations.
+- Can I use my company logo and branding? Yes, BTrained is designed to support custom branding options based on the selected package.
+- Can I create my own courses? Yes, the platform is designed to support course and training programme management.
+- Does BTrained support AI? Yes, its product direction includes AI-assisted content development and learning support.
+- Can I use BTrained for employee training? Yes, organisations can use it for employee onboarding, training and professional development.
+- Can I launch my own learning website? Yes, BTrained offers white-label capabilities, including custom branding and domain options depending on implementation.
+- How can I get started? Contact the Baigen Technolabs team to understand the platform and request a personalised demo.

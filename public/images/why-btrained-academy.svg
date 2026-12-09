@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none">
+  <defs>
+    <linearGradient id="bgGlow" x1="20" y1="20" x2="340" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="90" y1="65" x2="268" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e295b"/>
+      <stop offset="60%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="125" y1="32" x2="235" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="laptopDrop" x="50" y="55" width="260" height="165" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#1e3a8a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <circle cx="180" cy="120" r="105" fill="url(#bgGlow)"/>
+  <circle cx="290" cy="64" r="36" fill="#67e8f9" fill-opacity="0.28"/>
+
+  <!-- Laptop -->
+  <g filter="url(#laptopDrop)">
+    <rect x="78" y="68" width="204" height="122" rx="14" fill="#1e295b"/>
+    <rect x="87" y="77" width="186" height="104" rx="8" fill="url(#screenGrad)"/>
+
+    <!-- Screen UI -->
+    <rect x="97" y="88" width="52" height="82" rx="6" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="104" y="98" width="38" height="6" rx="3" fill="#ffffff" fill-opacity="0.8"/>
+    <rect x="104" y="112" width="32" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.45"/>
+    <rect x="104" y="123" width="36" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.45"/>
+    <rect x="104" y="134" width="28" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.45"/>
+
+    <rect x="157" y="88" width="106" height="42" rx="7" fill="#ffffff" fill-opacity="0.94"/>
+    <path d="M168 118C178 108 188 114 202 104C214 96 226 105 248 94" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="248" cy="94" r="3.5" fill="#06b6d4"/>
+
+    <rect x="157" y="137" width="50" height="33" rx="6" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="213" y="137" width="50" height="33" rx="6" fill="#ffffff" fill-opacity="0.22"/>
+
+    <!-- Laptop Base -->
+    <path d="M58 190H302L292 204C290 207 286 208 282 208H78C74 208 70 207 68 204L58 190Z" fill="#cbd5e1"/>
+    <rect x="152" y="190" width="56" height="5" rx="2.5" fill="#94a3b8"/>
+  </g>
+
+  <!-- Floating Graduation Cap -->
+  <path d="M150 56V76C150 83 163 88 180 88C197 88 210 83 210 76V56H150Z" fill="#1e295b"/>
+  <path d="M180 24L236 48L180 72L124 48L180 24Z" fill="url(#capGrad)"/>
+  <path d="M180 27L228 48L180 69L132 48L180 27Z" stroke="#67e8f9" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M222 54V78" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="222" cy="80" r="4" fill="#6d4ae8"/>
+
+  <!-- Sparkle Accents -->
+  <path d="M312 102L315 110L323 113L315 116L312 124L309 116L301 113L309 110L312 102Z" fill="#2563eb"/>
+  <path d="M46 118L49 125L56 128L49 131L46 138L43 131L36 128L43 125L46 118Z" fill="#06b6d4"/>
+  <circle cx="288" cy="148" r="5" fill="#6d4ae8" fill-opacity="0.65"/>
+</svg>

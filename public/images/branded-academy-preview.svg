@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="560" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="55%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="orbBlue" x1="80" y1="40" x2="360" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="capTop" x1="90" y1="90" x2="265" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e295b"/>
+      <stop offset="55%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="bookCyan" x1="95" y1="215" x2="275" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="bookPurple" x1="82" y1="255" x2="285" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5b3bd9"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="portalBar" x1="255" y1="168" x2="505" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6d4ae8"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="softShadow" x="210" y="95" width="330" height="235" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1e3a8a" flood-opacity="0.14"/>
+    </filter>
+    <filter id="bookShadow" x="55" y="195" width="255" height="145" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#1e295b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="560" height="400" rx="24" fill="url(#cardBg)"/>
+  <circle cx="170" cy="180" r="145" fill="url(#orbBlue)"/>
+  <circle cx="445" cy="95" r="90" fill="#a5f3fc" fill-opacity="0.26"/>
+  <path d="M-20 335C95 270 215 360 350 300C445 258 505 275 580 235V410H-20V335Z" fill="#ffffff" fill-opacity="0.45"/>
+
+  <!-- Stacked Academy Books & Graduation Cap -->
+  <g filter="url(#bookShadow)">
+    <rect x="78" y="266" width="206" height="42" rx="10" fill="url(#bookPurple)"/>
+    <rect x="92" y="274" width="186" height="26" rx="6" fill="#ffffff" fill-opacity="0.9"/>
+    <rect x="106" y="283" width="110" height="5" rx="2.5" fill="#c7d2fe"/>
+    <rect x="92" y="224" width="184" height="42" rx="10" fill="url(#bookCyan)"/>
+    <rect x="106" y="232" width="164" height="26" rx="6" fill="#ffffff" fill-opacity="0.92"/>
+    <rect x="120" y="241" width="96" height="5" rx="2.5" fill="#bae6fd"/>
+  </g>
+
+  <!-- Graduation Cap -->
+  <path d="M126 160V198C126 211 151 220 182 220C213 220 238 211 238 198V160H126Z" fill="#1e295b"/>
+  <path d="M182 104L276 144L182 184L88 144L182 104Z" fill="url(#capTop)"/>
+  <path d="M182 108L266 144L182 180L98 144L182 108Z" stroke="#67e8f9" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="182" cy="144" r="5" fill="#38bdf8"/>
+  <path d="M250 156V198" stroke="#06b6d4" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="250" cy="202" r="5.5" fill="#6d4ae8"/>
+
+  <!-- Branded Online Academy Portal Floating Preview Card -->
+  <g filter="url(#softShadow)">
+    <rect x="234" y="114" width="286" height="190" rx="18" fill="#ffffff"/>
+    <rect x="234" y="114" width="286" height="190" rx="18" stroke="#dbeafe" stroke-width="1.5"/>
+
+    <!-- Browser / Portal Top Chrome -->
+    <rect x="234" y="114" width="286" height="36" rx="18" fill="#f8faff"/>
+    <rect x="234" y="134" width="286" height="16" fill="#f8faff"/>
+    <line x1="234" y1="150" x2="520" y2="150" stroke="#e2e8f0"/>
+    <circle cx="254" cy="132" r="4" fill="#a78bfa"/>
+    <circle cx="267" cy="132" r="4" fill="#60a5fa"/>
+    <circle cx="280" cy="132" r="4" fill="#22d3ee"/>
+    <rect x="296" y="123" width="160" height="18" rx="9" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="312" y="135" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600">academy.yourbrand.com</text>
+
+    <!-- Brand Header Inside Portal -->
+    <rect x="252" y="164" width="250" height="44" rx="11" fill="url(#portalBar)"/>
+    <circle cx="274" cy="186" r="11" fill="#ffffff" fill-opacity="0.22"/>
+    <path d="M269 186L273 190L280 182" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="294" y="182" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">Your Brand</text>
+    <text x="294" y="196" fill="#dbeafe" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="500">Your Learning Portal</text>
+
+    <!-- Mini Module Cards Inside Portal -->
+    <rect x="252" y="220" width="119" height="66" rx="10" fill="#f8faff" stroke="#e0e7ff"/>
+    <rect x="263" y="231" width="26" height="26" rx="7" fill="#ede9fe"/>
+    <path d="M271 244H281M271 249H278" stroke="#6d4ae8" stroke-width="2" stroke-linecap="round"/>
+    <text x="296" y="242" fill="#1e295b" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700">Courses</text>
+    <text x="296" y="254" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="8.5">Branded Modules</text>
+    <rect x="263" y="267" width="96" height="6" rx="3" fill="#e2e8f0"/>
+    <rect x="263" y="267" width="72" height="6" rx="3" fill="#2563eb"/>
+
+    <rect x="383" y="220" width="119" height="66" rx="10" fill="#f0fdfe" stroke="#cffafe"/>
+    <rect x="394" y="231" width="26" height="26" rx="7" fill="#cffafe"/>
+    <path d="M402 244L406 248L413 240" stroke="#0891b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="427" y="242" fill="#1e295b" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700">Certificates</text>
+    <text x="427" y="254" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="8.5">Custom Identity</text>
+    <rect x="394" y="267" width="96" height="6" rx="3" fill="#cffafe"/>
+    <rect x="394" y="267" width="84" height="6" rx="3" fill="#06b6d4"/>
+  </g>
+
+  <!-- Accent Sparkles -->
+  <path d="M495 56L499 66L509 70L499 74L495 84L491 74L481 70L491 66L495 56Z" fill="#06b6d4"/>
+  <path d="M68 88L71 95L78 98L71 101L68 108L65 101L58 98L65 95L68 88Z" fill="#6d4ae8" fill-opacity="0.7"/>
+</svg>
